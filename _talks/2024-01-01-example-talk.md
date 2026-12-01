@@ -6,6 +6,7 @@ permalink: /talks/2024-01-01-example-talk
 venue: "华中科技大学计算机科学与技术学院"
 date: 2024-01-01
 location: "武汉, 中国"
+published: false
 ---
 
 这是一个示例学术报告，展示了如何添加演讲记录到你的个人主页。

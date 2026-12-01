@@ -10,6 +10,7 @@ slidesurl: # 'http://lplalbert.github.io/files/slides1.pdf'
 paperurl: # 'http://lplalbert.github.io/files/paper1.pdf'
 bibtexurl: # 'http://lplalbert.github.io/files/bibtex1.bib'
 citation: '李沛霖, 作者2, 作者3. (2024). &quot;示例论文标题.&quot; <i>示例期刊或会议</i>.'
+published: false
 ---
 这是论文的详细描述部分。当用户点击论文链接时，会显示这个页面的完整内容。你可以在这里添加：
 
